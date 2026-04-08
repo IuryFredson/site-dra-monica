@@ -233,7 +233,7 @@ const App = () => {
                 href={whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-10 py-5 rounded-full text-white font-bold text-lg flex items-center justify-center gap-2 shadow-lg hover:scale-105 transition-all"
+                className="px-8 py-4 md:px-12 md:py-6 rounded-full text-white font-bold text-lg md:text-2xl flex items-center justify-center gap-2 shadow-lg hover:scale-105 transition-all"
                 style={{ backgroundColor: colors.primary }}
               >
                 Agendar minha consulta <ChevronRight size={20} />
