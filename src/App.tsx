@@ -266,6 +266,16 @@ const App = () => {
                 Dra. Mônica Nóbrega
               </p>
             </div>
+
+            <div className="mt-6 bg-white p-5 rounded-2xl shadow-md border border-[#F3D9DE] lg:hidden">
+              <p className="font-serif text-base italic text-[#2D2926] mb-2">
+                Cuidar da mulher exige atenção, respeito e presença em cada
+                detalhe.
+              </p>
+              <p className="text-xs font-bold text-[#B86F7A]">
+                Dra. Mônica Nóbrega
+              </p>
+            </div>
           </div>
         </div>
 
