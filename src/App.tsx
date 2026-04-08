@@ -388,7 +388,7 @@ const App = () => {
             <div className="absolute -bottom-6 -right-6 bg-[#B86F7A] p-8 rounded-3xl shadow-2xl">
               <p className="text-3xl font-serif font-bold">Tecnologia</p>
               <p className="text-xs font-bold opacity-80 uppercase tracking-widest">
-                Espaço para diferencial técnico
+                Mais clareza e segurança em cada exame
               </p>
             </div>
           </div>
